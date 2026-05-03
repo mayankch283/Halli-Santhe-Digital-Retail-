@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Shop canopy -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M8,38 L48,18 L88,38 Z"/>
+    <!-- Shop body -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"
+        android:pathData="M16,38 H80 V78 H16 Z"/>
+    <!-- Door -->
+    <path android:fillColor="#E8651A"
+        android:pathData="M38,78 V56 Q38,50 44,50 H52 Q58,50 58,56 V78 Z"/>
+    <!-- Window left -->
+    <path android:fillColor="#E8651A" android:fillAlpha="0.7"
+        android:pathData="M20,46 H34 V62 H20 Z"/>
+    <!-- Window right -->
+    <path android:fillColor="#E8651A" android:fillAlpha="0.7"
+        android:pathData="M62,46 H76 V62 H62 Z"/>
+    <!-- Roof line detail -->
+    <path android:fillColor="#E8651A"
+        android:pathData="M8,38 H88 V42 H8 Z"/>
+</vector>

@@ -1,0 +1,42 @@
+{
+  "_INSTRUCTIONS": [
+    "REPLACE THIS FILE with your real google-services.json from Firebase Console.",
+    "",
+    "Steps:",
+    "1. Go to https://console.firebase.google.com",
+    "2. Create a new project named 'HalliSanthe'",
+    "3. Add an Android app with package name: com.halliSanthe",
+    "4. Download google-services.json and replace this file",
+    "5. In Firebase Console, enable:",
+    "   - Firestore Database (start in test mode for development)",
+    "   - Firebase Storage",
+    "   - Authentication (optional, for future login feature)",
+    "",
+    "Firestore Collections needed:",
+    "  - products  (auto-created when first product is uploaded)",
+    "  - messages  (auto-created when first message is sent)",
+    "  - users     (optional, for profile persistence)"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "YOUR_APP_ID",
+        "android_client_info": {
+          "package_name": "com.halliSanthe"
+        }
+      },
+      "api_key": [{"current_key": "YOUR_API_KEY"}],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

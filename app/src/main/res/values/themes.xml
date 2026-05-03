@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HalliSanthe" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/saffron</item>
+        <item name="colorPrimaryVariant">@color/saffron_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/indigo</item>
+        <item name="colorSecondaryVariant">@color/indigo</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/saffron</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+    <style name="Theme.HalliSanthe.Splash" parent="Theme.HalliSanthe">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/saffron</item>
+    </style>
+
+    <style name="Theme.HalliSanthe.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+
+    <style name="Widget.HalliSanthe.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:letterSpacing">0.02</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+</resources>

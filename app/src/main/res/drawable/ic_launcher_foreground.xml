@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stall canopy -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M20,50 L54,30 L88,50 Z"/>
+    <!-- Stall body -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"
+        android:pathData="M26,50 H82 V82 H26 Z"/>
+    <!-- Door -->
+    <path android:fillColor="#E8651A"
+        android:pathData="M44,82 V64 Q44,58 50,58 H58 Q64,58 64,64 V82 Z"/>
+    <!-- Roof accent -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M20,50 H88 V54 H20 Z"/>
+</vector>
